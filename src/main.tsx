@@ -68,7 +68,7 @@ function Envelope({
       <span className="wax">{initials}</span>
       <span className="caption">
         <span
-          className="script"
+          className="names"
           style={{ fontSize: Math.min(8.7, 130 / names.length) + "cqw" }}
         >
           {names}
@@ -103,7 +103,7 @@ function Invitation({ replay }: { replay: () => void }) {
         <div className="script monogram">{initials}</div>
         <small>Together with our families</small>
         <p>We invite you to celebrate our wedding</p>
-        <h1 className="script">
+        <h1 className="names">
           {w.bride}
           <span>{w.brideParents}</span>
           <i>&amp;</i>
@@ -197,7 +197,7 @@ function Invitation({ replay }: { replay: () => void }) {
         )}
         <Section>
           <p>{w.closing}</p>
-          <h2 className="mt-6">{names}</h2>
+          <h2 className="names mt-6">{names}</h2>
           <div className="monogram script">{initials} ♡</div>
           {show.replay && (
             <button className="action" onClick={replay}>

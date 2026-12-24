@@ -2,8 +2,15 @@
 import { DateTime } from "luxon";
 import { wedding as w } from "./config/weddingConfig";
 
-export const localDate = (date: string, time: string) =>
-  DateTime.fromISO(date + "T" + time, { zone: w.timezone, locale: "en-US" });
+// Accepts 12-hour ("08:30 PM") and 24-hour ("20:30") times.
+export const localDate = (date: string, time: string) => {
+  const value = time.replace(/\s/g, "").toUpperCase();
+  return DateTime.fromFormat(
+    date + " " + value,
+    /[AP]M$/.test(value) ? "yyyy-MM-dd h:mma" : "yyyy-MM-dd H:mm",
+    { zone: w.timezone, locale: "en-US" },
+  );
+};
 export const start = localDate(w.date, w.time);
 export const names = w.bride + " & " + w.groom;
 

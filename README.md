@@ -5,7 +5,7 @@ Node.js 22.20 সহ পরীক্ষা করা হয়েছে। প্�
 শুধু [src/config/weddingConfig.ts](src/config/weddingConfig.ts) সম্পাদনা করুন। উদ্ধৃতি চিহ্নের ভেতরে নমুনা তথ্য বদলান।
 
 - `bride`, `groom` বদলালে নাম ও সিলের আদ্যক্ষর বদলাবে। `brideParents`, `groomParents` চাইলে পুরো লাইন লিখুন।
-- `date` দিন YYYY-MM-DD আকারে। `time` দিন HH:mm আকারে, যেমন সন্ধ্যা সাতটার জন্য 19:00। `timezone` বাংলাদেশের জন্য Asia/Dhaka। `durationHours` ক্যালেন্ডারে অনুষ্ঠানের দৈর্ঘ্য।
+- `date` দিন YYYY-MM-DD আকারে। `time` দিন ১২ ঘণ্টার আকারে AM/PM সহ, যেমন সন্ধ্যা সাতটার জন্য 07:00 PM। `timezone` বাংলাদেশের জন্য Asia/Dhaka। `durationHours` ক্যালেন্ডারে অনুষ্ঠানের দৈর্ঘ্য।
 - `venue`, `address` বদলান। `mapsUrl` এ নির্দিষ্ট Google Maps লিংক দিতে পারেন। খালি থাকলে নাম ও ঠিকানা দিয়ে সার্চ হবে। ম্যাপ দেখাতে `mapsEmbedUrl` এ iframe এর src দিন।
 - `events` এ আলাদা সময়সহ অনুষ্ঠান যোগ করুন। মূল সময় বদলালে Dinner এর সময়ও দেখে নিন। তালিকা বাদ দিতে `show.events` false করুন।
 - `message`, `closing`, `transportation` নিজের মতো লিখুন। `whatsapp` এ দেশের কোডসহ নম্বর লিখলে অতিথিরা শুভেচ্ছা পাঠাতে পারবেন।
