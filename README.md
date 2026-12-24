@@ -1,3 +1,25 @@
+﻿# নিজের বিয়ের কার্ড তৈরি করুন
+
+Node.js 22.20 সহ পরীক্ষা করা হয়েছে। প্রথমবার `npm.cmd ci` চালান। এরপর `npm.cmd run dev` চালিয়ে টার্মিনালের Local লিংক খুলুন।
+
+শুধু [src/config/weddingConfig.ts](src/config/weddingConfig.ts) সম্পাদনা করুন। উদ্ধৃতি চিহ্নের ভেতরে নমুনা তথ্য বদলান।
+
+- `bride`, `groom` বদলালে নাম ও সিলের আদ্যক্ষর বদলাবে। `brideParents`, `groomParents` চাইলে পুরো লাইন লিখুন।
+- `date` দিন YYYY-MM-DD আকারে। `time` দিন HH:mm আকারে, যেমন সন্ধ্যা সাতটার জন্য 19:00। `timezone` বাংলাদেশের জন্য Asia/Dhaka। `durationHours` ক্যালেন্ডারে অনুষ্ঠানের দৈর্ঘ্য।
+- `venue`, `address` বদলান। `mapsUrl` এ নির্দিষ্ট Google Maps লিংক দিতে পারেন। খালি থাকলে নাম ও ঠিকানা দিয়ে সার্চ হবে। ম্যাপ দেখাতে `mapsEmbedUrl` এ iframe এর src দিন।
+- `events` এ আলাদা সময়সহ অনুষ্ঠান যোগ করুন। মূল সময় বদলালে Dinner এর সময়ও দেখে নিন। তালিকা বাদ দিতে `show.events` false করুন।
+- `message`, `closing`, `transportation` নিজের মতো লিখুন। `whatsapp` এ দেশের কোডসহ নম্বর লিখলে অতিথিরা শুভেচ্ছা পাঠাতে পারবেন।
+- নিজের ছবি ও ব্যবহারের অনুমতি আছে এমন গান যথাক্রমে public/couple.jpg ও public/music.mp3 এ রাখুন। `photo` তে 'couple.jpg' আর `music` এ 'music.mp3' লিখুন। খাম খুললে গান শুরু হয়। খালি রাখলে অংশগুলো লুকানো থাকে।
+- `theme` থেকে লেখা, বোতাম ও ব্যাকগ্রাউন্ডের রং বদলানো যায়। খাম ও বর্ডারের ছবির রং স্থির। `show` থেকে বিভিন্ন অংশ চালু বা বন্ধ করুন।
+
+## প্রকাশ
+
+`npm.cmd run build` চালিয়ে তৈরি হওয়া dist ফোল্ডার Netlify তে প্রকাশ করুন। অথবা Vercel বা Netlify তে রিপোজিটরি যুক্ত করে build command `npm run build` এবং output directory `dist` দিন। তথ্য পরিবর্তনের পর আবার বিল্ড ও ডিপ্লয় করুন। অতিথিদের প্রকাশিত সাইটের লিংক দিন। লিংক থাকলে যে কেউ কার্ড দেখতে পারবেন। কনফিগে গোপন তথ্য রাখবেন না।
+
+---
+
+## Original project brief
+
 # wedding-invitation
 # Interactive Luxury Wedding Invitation Website
 
@@ -293,3 +315,4 @@ All animations, envelope interactions, scratch effects, countdown, calendar down
 Include a README file explaining how to change the bride and groom names, wedding date, time, location, images, and music, and how to deploy the website.
 
 The final result must closely resemble the attached reference video while maintaining a premium, romantic, elegant, and professional wedding invitation experience.
+
